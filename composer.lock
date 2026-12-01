@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "395baf86b6d32e01844de3cf40b8c4eb",
+    "content-hash": "bd3037da43178649c000ec3403c5a680",
     "packages": [
         {
             "name": "ergebnis/json",
@@ -769,16 +769,16 @@
         },
         {
             "name": "ergebnis/php-cs-fixer-config",
-            "version": "6.66.0",
+            "version": "6.67.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/php-cs-fixer-config.git",
-                "reference": "18b7e419eb9a285a682be6d02ad6c3e11190bb94"
+                "reference": "c6271deab5a33557d649256f1f9998516dd2eb38"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/php-cs-fixer-config/zipball/18b7e419eb9a285a682be6d02ad6c3e11190bb94",
-                "reference": "18b7e419eb9a285a682be6d02ad6c3e11190bb94",
+                "url": "https://api.github.com/repos/ergebnis/php-cs-fixer-config/zipball/c6271deab5a33557d649256f1f9998516dd2eb38",
+                "reference": "c6271deab5a33557d649256f1f9998516dd2eb38",
                 "shasum": ""
             },
             "require": {
@@ -786,10 +786,10 @@
                 "ext-filter": "*",
                 "friendsofphp/php-cs-fixer": "~3.95.32",
                 "kubawerlos/php-cs-fixer-custom-fixers": "~3.37.5",
-                "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
+                "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0 || ~8.7.0"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.56.1",
+                "ergebnis/composer-normalize": "^2.57.0",
                 "ergebnis/data-provider": "^3.7.1",
                 "ergebnis/license": "^2.9.0",
                 "ergebnis/phpstan-rules": "^2.17.1",
@@ -798,9 +798,9 @@
                 "fakerphp/faker": "^1.24.1",
                 "phpstan/extension-installer": "^1.4.3",
                 "phpstan/phpstan": "^2.3.6",
-                "phpstan/phpstan-deprecation-rules": "^2.0.5",
+                "phpstan/phpstan-deprecation-rules": "^2.0.6",
                 "phpstan/phpstan-phpunit": "^2.1.2",
-                "phpstan/phpstan-strict-rules": "^2.1.1",
+                "phpstan/phpstan-strict-rules": "^2.1.2",
                 "phpunit/phpunit": "^9.6.33",
                 "rector/rector": "^2.8.1",
                 "symfony/filesystem": "^5.4.56 || ^6.4.50 || ^7.4.23 || ^8.1.11",
@@ -809,7 +809,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "6.66-dev"
+                    "dev-main": "6.67-dev"
                 },
                 "composer-normalize": {
                     "indent-size": 2,
@@ -839,7 +839,7 @@
                 "security": "https://github.com/ergebnis/php-cs-fixer-config/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/php-cs-fixer-config"
             },
-            "time": "2026-11-19T13:17:32+00:00"
+            "time": "2026-11-24T15:48:58+00:00"
         },
         {
             "name": "ergebnis/phpunit-slow-test-detector",
